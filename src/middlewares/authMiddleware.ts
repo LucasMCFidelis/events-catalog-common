@@ -4,6 +4,7 @@ import { getMockScenario } from "../config/getMockScenario.js";
 import { resolveServiceUrl } from "../config/resolveServiceUrl.js";
 import { handleAxiosError } from "../errors/handleAxiosError.js";
 import "../types/index.js";
+import { buildServiceHeaders } from "../config/buildServiceHeaders.js";
 
 export async function authMiddleware(request: FastifyRequest, reply: FastifyReply) {
   const authorizationHeader = request.headers.authorization;
@@ -20,10 +21,10 @@ export async function authMiddleware(request: FastifyRequest, reply: FastifyRepl
       `${resolveServiceUrl("AUTH")}/validate-token`,
       {},
       {
-        headers: {
-          Authorization: `Bearer ${token}`,
-          "x-mock-scenario": getMockScenario(request, "auth"),
-        },
+        headers: buildServiceHeaders({
+          bearerToken: token,
+          scenario: getMockScenario(request, "auth"),
+        }),
       }
     );
 

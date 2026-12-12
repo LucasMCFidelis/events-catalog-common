@@ -1,6 +1,6 @@
 import type { FastifyRequest } from "fastify";
 
-export type MockedService = "auth" | "email" | "event";
+export type MockedService = "auth" | "email" | "event" | "mapbox" | "user" ;
 
 /** Lê `x-mock-<serviço>-scenario`; só tem efeito com ACTIVE_MOCK="true". */
 export function getMockScenario(request: FastifyRequest, service: MockedService) {
