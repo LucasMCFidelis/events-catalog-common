@@ -1,6 +1,6 @@
 {
   "name": "@lucasmcfidelis/events-catalog-common",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Middlewares, tratamento de erros e tipos compartilhados do Catálogo de Eventos",
   "repository": {
     "type": "git",
@@ -13,15 +13,21 @@
       "default": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc",
     "test": "tsx --test test/*.test.ts",
     "prepack": "npm run build"
   },
   "license": "ISC",
-  "engines": { "node": ">=20" },
-  "publishConfig": { "access": "public" },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "peerDependencies": {
     "axios": "^1.7.9",
     "fastify": "^5.2.1",
