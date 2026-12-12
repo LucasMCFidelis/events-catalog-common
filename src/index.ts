@@ -6,4 +6,4 @@ export { handleAxiosError } from "./errors/handleAxiosError.js";
 export { resolveServiceUrl } from "./config/resolveServiceUrl.js";
 export { getMockScenario, type MockedService } from "./config/getMockScenario.js";
 export { schemaId } from "./schemas/schemaId.js";
-export type { ErrorResponse, UserTokenPayload } from "./types/index.js";
+export type { ErrorResponse, UserTokenPayload, UserRole } from "./types/index.js";

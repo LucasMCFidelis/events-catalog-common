@@ -7,6 +7,8 @@ export type ErrorResponse =
   | "Erro de autenticação"
   | "Erro de Conflito";
 
+export type UserRole = "Admin" | "User";
+
 export interface UserTokenPayload {
   userId: string;
   userEmail: string;
